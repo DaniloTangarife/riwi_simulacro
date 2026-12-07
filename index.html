@@ -109,16 +109,29 @@
         </section>
 
         <!-- NOSOTROS (#about) -->
-        <section id="about" aria-labelledby="about-title">
-            <span>Nosotros</span>
+        <section id="about" aria-labelledby="about-title" class="py-16">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 gap-10 items-center">
 
-            <h2 id="about-title">Un lugar pensado para concentrarte y conectar</h2>
-            <p>Tenemos tres sedes en el Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto</p>
-            
-            <a href="#spaces">Ver espacios →</a>
-            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
-                 alt="Equipo de personas trabajando colaborativamente en un espacio de coworking con escritorios y plantas"
-                 width="800" height="533" loading="lazy">
+                    <div class="order-2">
+                        <span class="inline-block px-3 py-1 rounded-pill bg-accent/10 text-accent text-xs font-semibold uppercase tracking-wider">Nosotros</span>
+                        <h2 id="about-title" class="mt-4 text-2xl font-bold leading-tight text-text">Un lugar pensado para concentrarte y conectar</h2>
+                        <p class="mt-4 text-sm text-muted leading-relaxed">Tenemos tres sedes en el Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto</p>
+                        
+                        <a href="#spaces"
+                           class="inline-flex items-center gap-2 mt-6 min-h-[44px] px-5 py-3 rounded-pill bg-accent text-on-accent text-sm font-semibold hover:bg-accent/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg active:scale-[0.98] transition-all">
+                            Ver espacios <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                    <div class="order-1">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                            alt="Equipo de personas trabajando colaborativamente en un espacio de coworking con escritorios y plantas"
+                            width="800" height="533" loading="lazy"
+                            class="w-full h-auto rounded-card object-cover aspect-[3/2]">
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- ESPACIOS (#spaces) -->
