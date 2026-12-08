@@ -80,7 +80,7 @@
         <div class="flex items-center justify-between h-16 lg:h-20">
 
         <a href="#home" class="flex items-baseline gap-1 shrink-0" aria-label="Altura Cowork — Inicio">
-            <span class="text-xl lg:text-2x1 font-bold tracking-tight text-text">Altura</span>
+            <span class="text-xl lg:text-2xl font-bold tracking-tight text-text">Altura</span>
             <span class="text-[10px] lg:text-xs font-medium tracking-[0.2em] uppercase text-accent">Cowork</span>
         </a>
 
@@ -98,7 +98,9 @@
 
         <!-- Nav: en móvil oculto hasta que el checkbox esté marcado (peer llega en paso 27) -->
         <nav aria-label="Navegación principal"
-            class="lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:py-0 lg:p absolute top-16 left-0 right-0 bg-bg/95 backdrop-blur border-b border-white/10 hidden peer-checked:flex flex-col items-center gap-2 py-4 px-4">
+            class="absolute top-16 left-0 right-0 bg-bg/95 backdrop-blur border-b border-white/10
+            hidden peer-checked:flex flex-col items-center gap-2 py-4 px-4
+            lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:py-0 lg:px-0 lg:bg-transparent lg:border-0 lg:backdrop-blur-none">
             <a href="#home" class="w-full text-center py-2 rounded-pill text-sm font-medium text-muted hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors lg:w-auto lg:py-1">Inicio</a>
             <a href="#about" class="w-full text-center py-2 rounded-pill text-sm font-medium text-muted hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors lg:w-auto lg:py-1">Nosotros</a>
             <a href="#spaces" class="w-full text-center py-2 rounded-pill text-sm font-medium text-muted hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors lg:w-auto lg:py-1">Espacios</a>
@@ -146,9 +148,9 @@
             <div class="max-w-7xl mx-auto px-4">
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
-                    <div class="order-2" lg:order-1>
+                    <div class="order-2 lg:order-1">
                         <span class="inline-block px-3 py-1 rounded-pill bg-accent/10 text-accent text-xs font-semibold uppercase tracking-wider">Nosotros</span>
-                        <h2 id="about-title" class="mt-4 text-2xl sm:text-3x1 lg:text-4x1 font-bold leading-tight text-text">Un lugar pensado para concentrarte y conectar</h2>
+                        <h2 id="about-title" class="mt-4 text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight text-text">Un lugar pensado para concentrarte y conectar</h2>
                         <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">Tenemos tres sedes en el Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto</p>
                         
                         <a href="#spaces"
@@ -157,7 +159,7 @@
                         </a>
                     </div>
 
-                    <div class="order-1" lg:order-2>
+                    <div class="order-1 lg:order-2">
                         <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
                             alt="Equipo de personas trabajando colaborativamente en un espacio de coworking con escritorios y plantas"
                             width="800" height="533" loading="lazy"
@@ -174,7 +176,7 @@
 
                     <div>
                         <span class="inline-block px-3 py-1 rounded-pill bg-accent/10 text-accent text-xs font-semibold uppercase tracking-wider">Espacios</span>
-                        <h2 id="spaces-title" class="mt-4 text-2xl sm:text-3x1 lg:text-4x1 font-bold leading-tight text-text">Planes para cada etapa de tu equipo</h2>
+                        <h2 id="spaces-title" class="mt-4 text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight text-text">Planes para cada etapa de tu equipo</h2>
                         <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
                     </div>
 
@@ -258,7 +260,7 @@
         <section id="testimonials" aria-labelledby="testimonials-title" class="py-16 sm:py-20 lg:py-28 bg-bg">
             <div class="maw-w-7xl mx-auto px-4">
                 <span class="inline-block px-3 py-1 rounded-pill bg-accent/10 text-accent text-xs font-semibold uppercase tracking-wider">Opiniones</span>
-                <h2 id="testimonials-title" class="mt-4 text-2xl sm:text-3x1 lg:text-4x1 font-bold leading-tight text-text">Lo que dice nuestra comunidad</h2>
+                <h2 id="testimonials-title" class="mt-4 text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight text-text">Lo que dice nuestra comunidad</h2>
 
                 <div class="mt-8">
                     <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-2 lg:grid lg:grid-cols-3 lg:overflow-visible lg:snap-none lg:pb-0">
@@ -313,16 +315,16 @@
 
         <!-- PRECIOS -->
         <section id="pricing" aria-labelledby="pricing-title" class="py-16 sm:py-20 lg:py-28">
-            <div class="max-w-7x1 mx-auto px-4">
-                <div class="text-center max-w-2x1 mx-auto">    
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto">    
                     <span class="inline-block px-3 py-1 rounded-pill bg-accent/10 text-accent text-xs font-semibold uppercase tracking-wider">Precios</span>
-                    <h2 id="pricing-title" class="mt-4 text-2x1 sm:text-3x1 lg:text-4x1 font-bold leading-tight text-text">Elige el plan que se ajusta a ti</h2>
+                    <h2 id="pricing-title" class="mt-4 text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight text-text">Elige el plan que se ajusta a ti</h2>
                 </div>
                     
                 <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
                     <article class="flex flex-col rounded-card bg-surface border border-white/5 p-6 hover:border-accent/30 transition-colors">
                         <h3 class="text-lg font-semibold text-text">Flexible</h3>
-                        <p class="mt-2 text-2x1 font-bold text-text">$350.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
+                        <p class="mt-2 text-2xl font-bold text-text">$350.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
                         <ul class="mt-4 flex-1 flex-col gap-2 text-sm text-muted" role="list">
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>10 días al mes</li>
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Internet y café incluidos</li>
@@ -334,8 +336,8 @@
                     <article class="flex flex-col rounded-card bg-surface border-2 border-accent p-6 relative">
                         <span class=" absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-pill bg-accent text-on-accent text-xs font-bold uppercase tracking-wider">Más elegido</span>
                         <h3 class="text-lg font-semibold text-text">Equipo</h3>
-                        <p class="mt-2 text-2x1 font-bold text-text">$1.200.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
-                        <ul role="list">
+                        <p class="mt-2 text-2xl font-bold text-text">$1.200.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
+                        <ul class="mt-4 flex-1 flex-col gap-2 text-sm text-muted" role="list">
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Oficina privada para 4 personas</li>
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>10 horas de sala de reunión</li>
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Dirección comercial</li>
@@ -345,8 +347,8 @@
 
                     <article class="flex flex-col rounded-card bg-surface border border-white/5 p-6 hover:border-accent/30 transition-colors">
                         <h3 class="text-lg font-semibold text-text">Empresa</h3>
-                        <p class="mt-2 text-2x1 font-bold text-text">$2.500.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
-                        <ul role="list">
+                        <p class="mt-2 text-2xl font-bold text-text">$2.500.000<span class="text-sm font-normal text-muted"> COP / mes</span></p>
+                        <ul class="mt-4 flex-1 flex-col gap-2 text-sm text-muted" role="list">
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Piso privado para 10 personas</li>
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Salas de reunión ilimitadas</li>
                             <li class="flex items-start gap-2"><span class="text-accent mt-0.5" aria-hidden="true">✓</span>Soporte prioritario</li>
@@ -360,7 +362,7 @@
     </main>
     
     <footer class="bg-footer border-t border-white/5">
-        <div class="max-w-7x1 mx-auto px-4 py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-4 py-10 lg:py-12">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <p class="text-xs sm:text-sm text-muted text-center md:text-left order-2 md:order-1">© 2026 Altura Cowork. Todos los derechos reservados.</p>
 
